@@ -116,7 +116,7 @@ omml-md/
 ## 相关项目
 
 - [geogebra-ggb-generator](https://github.com/fvhuu/geogebra-ggb-generator)：用代码生成 GeoGebra `.ggb` 文件
-- [geogebra-ggb-mcp](https://github.com/fvhuu/geogebra-ggb-mcp)：同款生成器的 MCP 服务器版
+- [geogebra-ggb-mcp](https://github.com/fvhuu/geogebra-ggb-generator/tree/main/mcp)：同款生成器的 MCP 服务器版（位于 geogebra-ggb-generator 的 mcp/ 目录）
 
 ## License
 
