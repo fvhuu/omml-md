@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omml-md"
+version = "0.1.0"
+description = "把带 LaTeX 公式的 Markdown 转成 Word (.docx)，公式为 Word 原生 OMML（可编辑、非图片）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "fvhuu" }]
+keywords = ["markdown", "docx", "word", "omml", "latex", "math", "ooxml"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Text Processing :: Markup",
+  "Topic :: Education",
+]
+dependencies = ["latex2mathml>=3.77"]
+
+[project.scripts]
+omml-md = "omml_md.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fvhuu/omml-md"
+
+[tool.setuptools]
+packages = ["omml_md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
